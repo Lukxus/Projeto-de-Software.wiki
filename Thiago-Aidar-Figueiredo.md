@@ -1,6 +1,7 @@
 # Thiago Aidar Figueiredo
-- **Nacionalidade:** Brasileiro
+- **Nacionalidade:** Brasileiro e Português 
 - **Idade:** 20 anos
+- **TIA:** 32144547
 
 # Áreas de interesse
 - Desenvolvimento de jogos digitais
@@ -15,6 +16,8 @@
 
 # Idiomas
 
-- Inglês (B2)
+- Português - Nativo
 
-- Alemão (B1)
+- Inglês - Avançado 
+
+- Alemão - Intermediário
