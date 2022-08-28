@@ -19,10 +19,10 @@
 * University of Missouri - Columbia High School Diploma
 
 # Formação Profissional
-* Estagio na empresa MAPS | Beyond Financial Services
+* Estágio na empresa MAPS | Beyond Financial Services
 * Iniciação Cientifica na área de Deep Learning
 
 # Idiomas
 * Inglês - Avançado
-* Português - Avançado
+* Português - Nativo
 * Espanhol - Intermediário
