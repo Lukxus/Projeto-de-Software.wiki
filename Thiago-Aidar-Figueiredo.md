@@ -16,8 +16,6 @@
 
 # Idiomas
 
-- Português - Nativo
-
 - Inglês - Avançado 
 
 - Alemão - Intermediário
