@@ -1,5 +1,5 @@
 # Thiago Aidar Figueiredo
-- **Nacionalidade:** Brasileiro e Português 
+- **Nacionalidade:** Brasileiro 
 - **Idade:** 20 anos
 - **TIA:** 32144547
 
