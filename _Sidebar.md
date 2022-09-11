@@ -1,15 +1,15 @@
-**Projeto**
+**1. Projeto**
 * [Resumo da proposta do projeto](https://github.com/Lukxus/Projeto-de-Software/wiki/1.-Projeto)
 
-**Equipe**
+**2. Equipe**
 * [Lucas Paulo da Rocha](https://github.com/Lukxus/Projeto-de-Software/wiki/Lucas-Paulo-da-Rocha)
 * [Luiz Octavio Tassinari Saraiva](https://github.com/Lukxus/Projeto-de-Software/wiki/Luiz-Octavio-Tassinari-Saraiva)
 * [Thiago Aidar Figueiredo](https://github.com/Lukxus/Projeto-de-Software/wiki/Thiago-Aidar-Figueiredo)
 
-**Diagramas**
+**3. Diagramas**
 * [Diagrama | Casos de uso 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso-001)
 
-**Especificações**
+**4. Especificações**
 * [Especificação | UC001 - Criar Cadastro ONG](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC001---Criar-Cadastro-ONG)
 * [Especificação | UC002 - Criar Cadastro Voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC002-Criar-Cadastro-Volunt%C3%A1rio)
 * [Especificação | UC003 - Recomendar voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003---Recomendar-volunt%C3%A1rio)
