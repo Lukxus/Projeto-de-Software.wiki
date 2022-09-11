@@ -6,6 +6,9 @@
 * [Luiz Octavio Tassinari Saraiva](https://github.com/Lukxus/Projeto-de-Software/wiki/Luiz-Octavio-Tassinari-Saraiva)
 * [Thiago Aidar Figueiredo](https://github.com/Lukxus/Projeto-de-Software/wiki/Thiago-Aidar-Figueiredo)
 
+**Diagramas**
+* [Diagrama | Casos de usos 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-usos---001)
+
 **Especificações**
 * [Especificação | UC001 - Criar Cadastro ONG](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC001---Criar-Cadastro-ONG)
 * [Especificação | UC002 - Criar Cadastro Voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC002-Criar-Cadastro-Volunt%C3%A1rio)
