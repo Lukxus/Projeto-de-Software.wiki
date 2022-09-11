@@ -1,4 +1,5 @@
 **1. Projeto**
+* [Home](https://github.com/Lukxus/Projeto-de-Software/wiki)
 * [Resumo da proposta do projeto](https://github.com/Lukxus/Projeto-de-Software/wiki/1.-Projeto)
 
 **2. Equipe**
