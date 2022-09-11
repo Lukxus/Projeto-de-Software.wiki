@@ -15,7 +15,7 @@ Nome | Criar cadastro ONG
 Atores | ONG
 Sumário | Registro de uma ONG na plataforma.
 Complexidade | Alta
-Regras de Negócio | RN1, RN2, RN3
+Regras de Negócio | RN1, RN2, RN3, RN7
 Pré-condições | Representante da Rede + Social disponível
 Pós-condição | ONG Aprovada/Rejeitada
 Pontos de Inclusão | Consultar Cadastro
