@@ -1,4 +1,4 @@
-# **Especificação | UC003 - Recomendar voluntário**
+# **Especificação | UC002 - Cadastrar voluntário**
 
 **Nome:** Luiz Octavio Tassinari Saraiva<br>
 **TIA:** 32030411
@@ -42,37 +42,38 @@ Voluntario confirma e-mail recebido dentro de 3 horas.  | Sistema envia e-mail c
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 6 – ONG não demonstra interesse em voluntários</h2>
+<br><h2>Fluxo alternativo – Passo 2 – E-mail encontrado no sistema</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW226017528 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW226017528 BCX2" style="display: flex; justify-content: flex-start;"><div id="{185dda94-55a4-443b-a9b7-e935b8703381}{143}" class="WACAltTextDescribedBy SCXW226017528 BCX2" aria-hidden="true"></div>
 
 Ações do ator | Ações do sistema
 -- | --
-ONG não demonstra interesse em voluntários | Sistema procura novos voluntários
+Voluntario informa e-mail | O sistema informa que o e-mail já consta no sistema. <br>
 
 </div></div></div><!--EndFragment-->
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 8 – Voluntário não aceita interesse da ONG</h2>
+<br><h2>Fluxo alternativo – Passo 5 – Dados informados são inválidos</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW143757845 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW143757845 BCX2" style="display: flex; justify-content: flex-start;"><div id="{97135be1-1678-4acb-8d0d-f693cc64e8dc}{34}" class="WACAltTextDescribedBy SCXW143757845 BCX2" aria-hidden="true"></div>
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntário não aceita interesse da ONG | Sistema informa ONG sobre o não do voluntário<br>Sistema finaliza processo de afiliação
+Voluntario providência dados cadastrais (CPF, Nome completo, telefone, endereço, área que deseja atuar e horário de disponibilidade) <br> Voluntário aceita os termos de serviço  | O sistema informa que os dados informados são inválidos <br>Manda um e-mail para o voluntário sobre o fracasso na criação do cadastro
 
 </div></div></div><!--EndFragment-->
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 9 – Voluntário não aceita os termos da parceira</h2>
+<br><h2>Fluxo alternativo – Passo 7 – Voluntário não verificou e-mail dentro de 3 horas</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW58906199 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW58906199 BCX2" style="display: flex; justify-content: flex-start;"><div id="{3f51f95d-81ad-4951-8484-9df6577c6b9c}{45}" class="WACAltTextDescribedBy SCXW58906199 BCX2" aria-hidden="true"></div>
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntário não aceita os termos da parceira ONG-Voluntário | Sistema notifica ONG sobre o não aceite do voluntário<br>Sistema finaliza processo de afiliação
+ | Sistema manda um e-mail para o voluntário confirmando criação do cadastro <br>
+Voluntario não confirma e-mail dentro de 3 horas | Sistema envia e-mail notificando fracasso da operação <br>
 
 </div></div></div><!--EndFragment-->
 </body>
