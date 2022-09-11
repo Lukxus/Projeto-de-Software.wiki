@@ -14,3 +14,9 @@ RN7 | Um mesmo CPF/CNPJ e e-mail só podem ser cadastrados uma vez
 </div></div></div><!--EndFragment-->
 </body>
 </html>
+
+**_Definições, Acrônimos e Abreviações:_**
+
+**ONG**: Organização não governamental
+**CPF**: Cadastro de Pessoa Física
+**CNPJ"": Cadastro Nacional de Pessoa Jurídica
