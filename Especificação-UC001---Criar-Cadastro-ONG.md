@@ -1,4 +1,3 @@
-<h1>Especificação UC001 - Criar Cadastro ONG<h1/>
 
 **Nome:** Thiago Aidar Figueiredo
 
