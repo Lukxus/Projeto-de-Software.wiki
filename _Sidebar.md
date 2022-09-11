@@ -3,7 +3,7 @@
 
 **Equipe**
 * [Lucas Paulo da Rocha](https://github.com/Lukxus/Projeto-de-Software/wiki/Lucas-Paulo-da-Rocha)
-* [Luiz Octavio Tassinari Saraiva](https://github.com/Lukxus/Projeto-de-Software/wiki/Luiz-Octavio-Tassarini-Saraiva)
+* [Luiz Octavio Tassinari Saraiva](https://github.com/Lukxus/Projeto-de-Software/wiki/Luiz-Octavio-Tassinari-Saraiva)
 * [Thiago Aidar Figueiredo](https://github.com/Lukxus/Projeto-de-Software/wiki/Thiago-Aidar-Figueiredo)
 
 **Diagramas**
