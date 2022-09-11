@@ -7,7 +7,7 @@
 * [Thiago Aidar Figueiredo](https://github.com/Lukxus/Projeto-de-Software/wiki/Thiago-Aidar-Figueiredo)
 
 **Diagramas**
-* [Diagrama | Casos de uso 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-usos---001)
+* [Diagrama | Casos de uso 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso-001)
 
 **Especificações**
 * [Especificação | UC001 - Criar Cadastro ONG](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC001---Criar-Cadastro-ONG)
