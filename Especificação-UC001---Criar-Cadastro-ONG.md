@@ -1,13 +1,12 @@
 <h1>Especificação UC001 - Criar Cadastro ONG<h1/>
-
 **Nome:** Thiago Aidar Figueiredo
 
 **TIA:**  32144547
 
-
 <img width="3335" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/88636387/189545409-c73b1818-7144-4970-8bb0-f4678a490b38.png">
-<html>
+
 <h2>Caso de uso - Criar cadastro ONG<h2/>
+<html>
 <body>
 <!--StartFragment-->
 
