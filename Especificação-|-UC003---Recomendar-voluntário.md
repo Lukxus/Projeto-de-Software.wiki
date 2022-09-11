@@ -15,7 +15,7 @@ Nome | Recomendar voluntário
 Atores | Voluntário e ONG
 Sumário | Juntar Voluntários e ONGs com perfis semelhantes
 Complexidade | Baixa
-Regras de negócio | RN1, RN2, RN3 e RN4
+Regras de negócio | RN4, RN5 e RN6
 Pré-Condições | ONG e Voluntário devem ter cadastro válido
 Pós-Condições | Informações são armazenadas
 Ponto de Inclusão | Não há
