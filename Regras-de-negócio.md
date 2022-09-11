@@ -21,4 +21,4 @@ RN7 | Um mesmo CPF/CNPJ e e-mail só podem ser cadastrados uma vez
 
 **CPF**: Cadastro de Pessoa Física
 
-**CNPJ"": Cadastro Nacional de Pessoa Jurídica
+**CNPJ**: Cadastro Nacional de Pessoa Jurídica
