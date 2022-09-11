@@ -6,21 +6,21 @@
 ![Captura de tela 2022-09-11 163316](https://user-images.githubusercontent.com/83554105/189545814-b2c317da-0e67-41c8-b459-831c57598618.png)
 
 
-<br><h2>Casos de recomendar voluntário – Visão da ONG e Voluntário</h2>
+<br><h2>Caso de cadastrar voluntário – Visão do Voluntário</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW47805859 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW47805859 BCX2" style="display: flex; justify-content: flex-start;"><div id="{e75654ca-4dc1-49f9-8743-4ed8cc9ba127}{131}" class="WACAltTextDescribedBy SCXW47805859 BCX2" aria-hidden="true"></div>
 
-Identificador | UC003
+Identificador | UC002
 -- | --
-Nome | Recomendar voluntário
-Atores | Voluntário e ONG
-Sumário | Juntar Voluntários e ONGs com perfis semelhantes
+Nome | Cadastra Voluntário
+Atores | Voluntário
+Sumário | Permitir que o voluntário se cadastre na plataforma da Rede + Social 
 Complexidade | Baixa
-Regras de negócio | RN1, RN2, RN3 e RN4
-Pré-Condições | ONG e Voluntário devem ter cadastro válido
+Regras de negócio | 
+Pré-Condições | Não há
 Pós-Condições | Informações são armazenadas
 Ponto de Inclusão | Não há
-Ponto de Extensão | Avaliar recomendação Aceitar recomendação
+Ponto de Extensão | Verifica cadastro 
 
 </div></div></div><!--EndFragment-->
 </body>
@@ -32,10 +32,11 @@ Ponto de Extensão | Avaliar recomendação Aceitar recomendação
 
 Ações do ator | Ações do sistema
 -- | --
-ONG começa a aceitar afiliações | Sistema consulta voluntários cadastrados não afiliados à ONGs<br>Sistema analisa horários e localização da ONG<br>Sistema analisa horários e localização do voluntário<br>Sistema exibe voluntários<br>
-ONG demonstra interesse em um voluntário | Sistema repassa interesse da ONG ao voluntário
-Voluntário avalia interesse das ONGs<br>Voluntário aceita os termos da parceira | Sistema repassa aceite do voluntário a ONG
-ONG aceita os termos de parceria | Sistema atualiza as informações do voluntário<br>Sistema atualiza as informações da ONG<br>Sistema notifica o voluntário que a afiliação foi concluída<br>Sistema notifica a ONG que a afiliação foi concluída
+Voluntário informa e-mail | O Sistema verifica se o e-mail já está cadastrado no sistema. <br>
+Voluntario providência dados cadastrais (CPF, Nome completo, telefone, endereço, área que deseja atuar e horário de disponibilidade). <br> Voluntário aceita os termos de serviço | O sistema verifica se as informações recebidas são válidas. <br> Sistema envia e-mail para o voluntario pedindo a confirmação da conclusão do cadastro. <br>
+Voluntario confirma e-mail recebido dentro de 3 horas.  | Sistema envia e-mail confirmando notificando sucesso da operação <br>
+
+
 
 </div></div></div><!--EndFragment-->
 </body>
