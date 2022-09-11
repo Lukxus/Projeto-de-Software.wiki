@@ -3,7 +3,8 @@
 **Nome:** Luiz Octavio Tassinari Saraiva<br>
 **TIA:** 32030411
 
-![Captura de tela 2022-09-11 163316](https://user-images.githubusercontent.com/83554105/189545814-b2c317da-0e67-41c8-b459-831c57598618.png)
+
+![x](https://user-images.githubusercontent.com/83554105/189547049-466d3a4d-dcd3-4c0c-bcb5-159066774930.png)
 
 
 <br><h2>Caso de cadastrar voluntário – Visão do Voluntário</h2>
@@ -19,8 +20,8 @@ Complexidade | Baixa
 Regras de negócio | RN1, RN2, RN4, RN7 
 Pré-Condições | Não há
 Pós-Condições | Informações são armazenadas
-Ponto de Inclusão | Não há
-Ponto de Extensão | Verifica cadastro 
+Ponto de Inclusão | Consular cadastro
+Ponto de Extensão | Não há 
 
 </div></div></div><!--EndFragment-->
 </body>
