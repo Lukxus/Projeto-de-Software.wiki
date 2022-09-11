@@ -16,7 +16,7 @@ Nome | Cadastra Voluntário
 Atores | Voluntário
 Sumário | Permitir que o voluntário se cadastre na plataforma da Rede + Social 
 Complexidade | Baixa
-Regras de negócio | 
+Regras de negócio | RN1, RN2, RN4, RN7 
 Pré-Condições | Não há
 Pós-Condições | Informações são armazenadas
 Ponto de Inclusão | Não há
