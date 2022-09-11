@@ -3,7 +3,8 @@
 **Nome:** Luiz Octavio Tassinari Saraiva<br>
 **TIA:** 32030411
 
-<img width="3851" alt="Caso de Uso - Rede + Social(2)" src="![image](https://user-images.githubusercontent.com/83554105/189545768-bb90f374-ec15-48db-b863-e55d24040cd6.png)">
+![Captura de tela 2022-09-11 163316](https://user-images.githubusercontent.com/83554105/189545814-b2c317da-0e67-41c8-b459-831c57598618.png)
+
 
 <br><h2>Casos de recomendar voluntário – Visão da ONG e Voluntário</h2>
 <html><body>
