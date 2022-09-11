@@ -7,6 +7,7 @@
 * Desenvolvimento de jogos digitais
 * Desenvolvimento de softwares
 * Machine Learning
+* Back-end
 
 ## Formação Acadêmica
 * Mackenzie - Ciência da Computação (2021 - 2024)
