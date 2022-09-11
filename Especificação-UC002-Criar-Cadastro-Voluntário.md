@@ -72,7 +72,7 @@ Voluntario providência dados cadastrais (CPF, Nome completo, telefone, endereç
 
 Ações do ator | Ações do sistema
 -- | --
-  | Sistema manda um e-mail para o voluntário confirmando criação do cadastro <br>
+ .| Sistema manda um e-mail para o voluntário confirmando criação do cadastro <br>
 Voluntario não confirma e-mail dentro de 3 horas | Sistema envia e-mail notificando fracasso da operação <br>
 
 </div></div></div><!--EndFragment-->
