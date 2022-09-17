@@ -9,6 +9,7 @@
 
 **3. Diagramas**
 * [Diagrama | Casos de uso 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso-001)
+* [Diagrama | Diagrama de classes 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-classes-001)
 
 **4. Especificações**
 * [Regras de negócio](https://github.com/Lukxus/Projeto-de-Software/wiki/Regras-de-neg%C3%B3cio)
