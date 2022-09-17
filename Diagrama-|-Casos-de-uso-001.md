@@ -1,1 +1,2 @@
-![image](https://user-images.githubusercontent.com/83554105/190873105-babbd16f-5844-46af-95b9-9e155a4712e0.png)
+
+<img width="1249" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/88636387/190873138-174be8f8-7fb0-41e1-b759-38cbfb3348c5.png">
