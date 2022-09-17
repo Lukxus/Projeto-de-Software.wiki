@@ -13,7 +13,7 @@
 
 Identificador | UC002
 -- | --
-Nome | Cadastra Voluntário
+Nome | Cadastrar Voluntário
 Atores | Voluntário
 Sumário | Permitir que o voluntário se cadastre na plataforma da Rede + Social 
 Complexidade | Baixa
