@@ -13,5 +13,5 @@
 **4. Especificações**
 * [Regras de negócio](https://github.com/Lukxus/Projeto-de-Software/wiki/Regras-de-neg%C3%B3cio)
 * [Especificação | UC001 - Criar Cadastro ONG](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC001---Criar-Cadastro-ONG)
-* [Especificação | UC002 - Criar Cadastro Voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC002-Criar-Cadastro-Volunt%C3%A1rio)
+* [Especificação | UC002 - Cadastro Voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC002-Criar-Cadastro-Volunt%C3%A1rio)
 * [Especificação | UC003 - Recomendar voluntário](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003---Recomendar-volunt%C3%A1rio)
