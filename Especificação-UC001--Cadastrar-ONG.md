@@ -11,7 +11,7 @@
 
 Identificador | UC001
 -- | --
-Nome | Criar cadastro ONG
+Nome | Cadastrar ONG
 Atores | ONG
 Sumário | Registro de uma ONG na plataforma.
 Complexidade | Alta
