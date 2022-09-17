@@ -1,1 +1,1 @@
-<img width="1249" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/83554105/190874604-1f654a35-2451-4078-a41e-166b456c4b95.png">
+<img width="1222" alt="Caso de Uso - Rede + Social (1)" src="https://user-images.githubusercontent.com/83554105/190876564-e82fe7df-11f5-46c4-9fe5-27fa831e5652.png">
