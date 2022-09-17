@@ -5,7 +5,7 @@
 
 <img width="3335" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/88636387/189545409-c73b1818-7144-4970-8bb0-f4678a490b38.png">
 
-<h2>Caso de uso - Criar cadastro ONG<h2/>
+<h2>Caso de uso - Cadastrar ONG<h2/>
 <html><body>
 <!--StartFragment-->
 
