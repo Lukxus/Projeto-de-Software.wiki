@@ -1,1 +1,2 @@
-<img width="1306" alt="Caso de Uso - Rede + Social (2)" src="https://user-images.githubusercontent.com/83554105/190876702-fa64b364-eae2-4083-9cc9-4fb5ff17e723.png">
+
+![Diagrama de caso de uso](https://user-images.githubusercontent.com/88636387/193377996-afca8b21-1244-4498-a2f7-6eeddb7cd55e.png)
