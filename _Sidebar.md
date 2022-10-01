@@ -19,5 +19,5 @@
 
 **5. Protótipos de Tela**
 * [Ajudar Financeiramente](https://github.com/Lukxus/Projeto-de-Software/wiki/Telas---Especificação-Ajudar-Financeiramente)
-* [Solicitar Desfiliação]
+* [Protótipo de tela | Solicitar Desfiliação]()
 * [Protótipo de tela | Abrir campanha](https://github.com/Lukxus/Projeto-de-Software/wiki/Prot%C3%B3tipo-de-tela-%7C-Abrir-campanha)
