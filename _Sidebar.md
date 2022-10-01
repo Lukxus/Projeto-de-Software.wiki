@@ -18,6 +18,6 @@
 * [Especificação | UC003 - Abrir Campanha](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Abrir-campanha)
 
 **5. Protótipos de Tela**
-* [Ajudar Financeiramente](https://github.com/Lukxus/Projeto-de-Software/wiki/Protótipo-de-Tela---Ajudar-Financeiramente)
+* [Protótipo de tela | Ajudar Financeiramente](https://github.com/Lukxus/Projeto-de-Software/wiki/Protótipo-de-Tela---Ajudar-Financeiramente)
 * [Solicitar Desfiliação]
 * [Protótipo de tela | Abrir campanha](https://github.com/Lukxus/Projeto-de-Software/wiki/Prot%C3%B3tipo-de-tela-%7C-Abrir-campanha)
