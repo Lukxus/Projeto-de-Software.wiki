@@ -1,5 +1,4 @@
-**Nome:** Thiago Aidar Figueiredo<br>
-**TIA:** 32144547
+Protótipo de Tela - Ajudar Financeiramente
 <h3> Página inicial <h3/>
 
 ![tela1](https://user-images.githubusercontent.com/88636387/193379123-7c627b20-7b27-48ea-a34b-e8e2408adfef.png)
