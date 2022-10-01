@@ -8,8 +8,8 @@
 * [Thiago Aidar Figueiredo](https://github.com/Lukxus/Projeto-de-Software/wiki/Thiago-Aidar-Figueiredo)
 
 **3. Diagramas**
-* [Diagrama | Casos de uso 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso-001)
-* [Diagrama | Diagrama de classes 001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-classes-001)
+* [Diagrama | Casos de uso](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso)
+* [Diagrama | Diagrama de classes](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-classes)
 
 **4. Especificações**
 * [Regras de negócio](https://github.com/Lukxus/Projeto-de-Software/wiki/Regras-de-neg%C3%B3cio)
