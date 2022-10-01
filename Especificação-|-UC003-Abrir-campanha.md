@@ -1,7 +1,7 @@
 **Nome:** Lucas Paulo da Rocha<br>
 **TIA:** 32196628
 
-
+<img width="3199" alt="Caso_de_Uso_-_Rede__Social_1" src="https://user-images.githubusercontent.com/73042947/193381605-c918ccfb-944c-464b-be32-fb6e096d4aa9.png">
 
 <br><h2>Casos de abrir campanha – Visão da ONG</h2>
 <html><body>
