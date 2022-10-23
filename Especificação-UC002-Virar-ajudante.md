@@ -36,7 +36,7 @@ Ponto de Extensão | Não há
 Ações do ator | Ações do sistema
 -- | --
 Voluntário seleciona opção de virar ajudante | Sistema abre tela para que dados de localização e de horários disponíveis sejam informados 
-Voluntario preenche os campos com os seus dados  | Sistema apaga as informações da ONG. 
+Voluntario preenche os campos com os seus dados  | Sistema Verifica dados <br>  Sistema envia e-mail para o voluntario e para ONG confirmando a inscrição do voluntario como ajudante na campanha e os horários de trabalho.
 
 
 
