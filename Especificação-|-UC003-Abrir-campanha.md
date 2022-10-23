@@ -30,7 +30,7 @@ Ponto de Extensão | Não há
 Ações do ator | Ações do sistema
 -- | --
 1 - ONG solicita abertura de campanha | 2 - Sistema processa dados da campanha   <br>2 - Sistema exibe voluntários compatíveis
-3 - ONG seleciona voluntários desejados | 4 - Sistema armazena relacionamento entre voluntário   e ONG   <br>5 - Sistema requisita revisão de informações
+3 - ONG defini voluntários desejados | 4 - Sistema armazena relacionamento entre voluntário   e ONG   <br>5 - Sistema requisita revisão de informações
 6 - ONG confirma as informações | 7 - Sistema armazena informações da campanha  <br>8 - Sistema abre campanha <br>9 - Sistema notifica abertura da campanha para ONG   <br>10 - Sistema notifica existência da campanha à voluntários
 <!--EndFragment-->
 </body>
@@ -50,14 +50,14 @@ Ações do ator | Ações do sistema
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 4 – ONG não se interessa por nenhum voluntário</h2>
+<br><h2>Fluxo alternativo – Passo 4 – Perfil de voluntário definido pela ONG não é compatível com nenhum voluntário ativo</h2>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do ator | Ações do sistema
 -- | --
-. | 1 - Sistema exibe novos voluntários e requisita uma nova resposta
+. | 1 - Sistema reporta fato, exibe novos voluntários e requisita uma nova resposta
 2 - ONG seleciona voluntários desejados e o caso de uso prossegue a partir do passo 4 | .
 
 <br><h2>Fluxo alternativo – Passo 7 – ONG detecta erro nas informações</h2>
