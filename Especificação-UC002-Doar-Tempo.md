@@ -57,9 +57,6 @@ Ações do ator | Ações do sistema
 </body>
 </html>
 
-</div></div></div><!--EndFragment-->
-</body>
-</html>
 
 <br><h2>Fluxo alternativo – Passo  – Voluntario não valida e-mail dentro de 3 horas</h2>
 <html><body>
