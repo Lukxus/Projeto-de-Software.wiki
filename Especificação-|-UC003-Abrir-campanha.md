@@ -16,9 +16,9 @@ Nome | Abrir campanha
 Atores | ONG
 Sumário | Juntar Voluntários e ONGs com perfis semelhantes para uma ação
 Complexidade | Baixa
-Regras de negócio | N]ao há
+Regras de negócio | RN5
 Pré-Condições | ONG deve ter afiliação e sessão aberta válida
-Pós-Condições | Informações são armazenadas
+Pós-Condições | Informações da campanha são armazenadas
 Ponto de Inclusão | Não há
 Ponto de Extensão | Não há
 
@@ -29,28 +29,36 @@ Ponto de Extensão | Não há
 
 Ações do ator | Ações do sistema
 -- | --
-ONG solicita abertura de campanha | Sistema solicita dados da campanha
-ONG informa dados da campanha | Sistema solicita objetivo da campanha
-ONG descreve a campanha | Sistema requisita revisão de informações
-ONG confirma as informações | Sistema abre campanha Sistema exibe campanha para voluntário
-
+1 - ONG solicita abertura de campanha | 2 - Sistema processa dados da campanha   <br>2 - Sistema exibe voluntários compatíveis
+3 - ONG seleciona voluntários desejados | 4 - Sistema armazena relacionamento entre voluntário   e ONG   <br>5 - Sistema requisita revisão de informações
+6 - ONG confirma as informações | 7 - Sistema armazena informações da campanha  <br>8 - Sistema abre campanha <br>9 - Sistema notifica abertura da campanha para ONG   <br>10 - Sistema notifica existência da campanha à voluntários
 <!--EndFragment-->
 </body>
 </html>
 
-<br><h2>Fluxo de exceção – Passo 5 – ONG não preenche um campo obrigatório </h2>
+<br><h2>Fluxo de exceção – Passo 1 – ONG não preenche um campo obrigatório </h2>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do ator | Ações do sistema
 -- | --
- . | Sistema reporta o fato e requisita uma nova resposta
-ONG corrige os dados informados e o caso de uso prossegue a partir do passo 5 | .
+ . | 1 - Sistema reporta o fato e requisita uma nova resposta
+2 - ONG corrige os dados informados e o caso de uso prossegue a partir do passo 1 | .
 
 <!--EndFragment-->
 </body>
 </html>
+
+<br><h2>Fluxo alternativo – Passo 4 – ONG não se interessa por nenhum voluntário</h2>
+<html>
+<body>
+<!--StartFragment-->
+
+Ações do ator | Ações do sistema
+-- | --
+. | 1 - Sistema exibe novos voluntários e requisita uma nova resposta
+2 - ONG seleciona voluntários desejados e o caso de uso prossegue a partir do passo 4 | .
 
 <br><h2>Fluxo alternativo – Passo 7 – ONG detecta erro nas informações</h2>
 <html>
@@ -59,7 +67,7 @@ ONG corrige os dados informados e o caso de uso prossegue a partir do passo 5 | 
 
 Ações do ator | Ações do sistema
 -- | --
-ONG corrige a informação inserida erroneamente | Sistema aceita a correção, e o caso de uso continua a partir do passo 7
+1 - ONG corrige as informações inseridas erroneamente | 2 - Sistema aceita a correção, e o caso de uso continua a partir do passo 7
 
 <!--EndFragment-->
 </body>
