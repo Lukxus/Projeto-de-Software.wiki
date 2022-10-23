@@ -4,7 +4,7 @@
 **TIA:** 32030411
 
 
-![image](https://user-images.githubusercontent.com/83554105/193379328-b978e592-b5ea-4655-b072-bd3c9f492b25.png)
+![image](https://user-images.githubusercontent.com/83554105/197372899-9d8189e5-addc-4232-807b-4286b9f1527a.png)
 
 
 
@@ -44,13 +44,13 @@ Voluntario preenche os campos com os seus dados  | Sistema apaga as informaçõe
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 3 – Voluntario preenche incorretamente os campos</h2>
+<br><h2>Fluxo alternativo – Passo  – Sistema verifica dados</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW226017528 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW226017528 BCX2" style="display: flex; justify-content: flex-start;"><div id="{185dda94-55a4-443b-a9b7-e935b8703381}{143}" class="WACAltTextDescribedBy SCXW226017528 BCX2" aria-hidden="true"></div>
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntario preenche os campos com os seus dados | Sistema abra um aviso dizendo que as informações.
+. |  Sistema Verifica dados. <br> Sistema abre um aviso dizendo que as informações são incompatíveis com a ONG. 
 
 </div></div></div><!--EndFragment-->
 </body>
