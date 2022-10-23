@@ -8,6 +8,7 @@ RN1 | Transferência deve ser realizada dentro do prazo limite do método de pag
 RN2 | Verificar e-mails de confirmação em até 3 horas
 RN3 | ONG não pode se desfiliar tendo uma campanha em andamento.
 RN4 | Transferências só podem ser feitas por PIX ou boleto
+RN5 | Voluntários não podem participar de duas campanhas ao mesmo tempo
 
 <!--EndFragment-->
 </body>
