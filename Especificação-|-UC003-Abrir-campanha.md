@@ -18,7 +18,7 @@ Sumário | Juntar Voluntários e ONGs com perfis semelhantes para uma ação
 Complexidade | Baixa
 Regras de negócio | RN5
 Pré-Condições | ONG deve ter conta ativa
-Pós-Condições | Informações de datas, local, voluntários, nome e tipo da campanha são armazenadas
+Pós-Condições | Informações de datas, local, voluntários, nome e tipo da campanha são armazenadas<br>Campanha é criada
 Ponto de Inclusão | Não há
 Ponto de Extensão | Não há
 
