@@ -17,7 +17,7 @@ Atores | ONG
 Sumário | Juntar Voluntários e ONGs com perfis semelhantes para uma ação
 Complexidade | Baixa
 Regras de negócio | RN5
-Pré-Condições | ONG deve ter afiliação e sessão aberta válida
+Pré-Condições | ONG deve ter conta ativa
 Pós-Condições | Informações da campanha são armazenadas
 Ponto de Inclusão | Não há
 Ponto de Extensão | Não há
