@@ -14,7 +14,7 @@
 **4. Especificações**
 * [Regras de negócio](https://github.com/Lukxus/Projeto-de-Software/wiki/Regras-de-neg%C3%B3cio)
 * [Especificação | UC001 - Ajudar Financeiramente](https://github.com/Lukxus/Projeto-de-Software/wiki/Especificação-UC001--Ajudar-Financeiramente)
-* [Especificação | UC002 - Doar tempo](https://github.com/Lukxus/Projeto-de-Software/wiki/Especificação-UC002-Virar-ajudante)
+* [Especificação | UC002 - Doar tempo](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-UC002-Doar-Tempo)
 * [Especificação | UC003 - Abrir Campanha](https://github.com/Lukxus/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Abrir-campanha)
 
 **5. Protótipos de Tela**
