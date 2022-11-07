@@ -5,8 +5,7 @@
 
 <img width="3075" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/88636387/193379538-01860e29-b380-4bc7-9cf1-c217cd28ef92.png">
 
-
-<h3>Caso de Uso – Ajudar Financeiramente - Visão voluntário <h3/>
+<h3> Caso de uso - Ajudar Financeiramente </h3>
 <html>
 <body>
 <!--StartFragment-->
@@ -14,12 +13,12 @@
 Identificador | UC001
 -- | --
 Nome | Ajudar Financeiramente
-Atores | Voluntário, Instituição Financeira
+Atores | Voluntário, Entidade Financeira
 Sumário | Voluntário realiza uma doação para uma ONG.
 Complexidade | Alta.
-Regras de Negócio | RN1, RN4
+Regras de Negócio | RN1,RN4,RN8,RN9,RN10, RN11
 Pré-condições | Campanha aberta e voluntário estar logado na plataforma.
-Pós-condição | Doação realizada.
+Pós-condição | Doação com status de “Finalizado” , transferência registrada no sistema e valor arrecadado da campanha alterado.
 Pontos de Inclusão | Não há
 Pontos de Extensão | Não há
 
@@ -27,44 +26,49 @@ Pontos de Extensão | Não há
 </body>
 </html>
 
-<h3>Fluxo Principal:<h3/>
+
+<h2> Fluxo Principal </h2>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do Ator | Ações do Sistema
 -- | --
-Voluntário seleciona opção de doar para a ONG. | Sistema mostra tela perguntando qual será o valor da doação e método de transferência.
-Voluntário informa valor da doação e método de transferência. | Sistema envia informações para transferência por PIX/boleto ao voluntário. <br>Sistema informa instituição financeira.
-Voluntário realiza transferência. <br>Instituição financeira informa que a transferência foi feita ao sistema. | Sistema recebe confirmação da instituição financeira. <br>Envia uma mensagem de êxito ao voluntário.
+1.Voluntário seleciona opção de doar para a ONG. | 2.Sistema mostra tela perguntando qual será o método de transferência e valor a ser doado.
+<br>3.Voluntário informa método de transferência e valor da doação. | 4.Sistema lê informações da doação e continua com o método escolhido pelo voluntário. <br>5.Sistema puxa informações da ONG, envia código PIX ao doador e registra a instância de doação no sistema com status “Não Finalizado”.
+6.Voluntário faz leitura do código PIX e realiza a doação. <br>7.Entidade Financeira aprova transação. <br>8.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | 9.Sistema recebe notificação da entidade financeira e confere as informações do doador com as informações de afiliação. <br>10.Sistema reconhece doação, altera seu status para “Finalizado” e a registra em seu banco de dados com doador, montante e destinatário. <br>11. Sistema notifica voluntário que a doação foi recebida. <br>12. Sistema notifica ONG da doação e atualiza o valor arrecadado no site.
 
 <!--EndFragment-->
 </body>
 </html>
 
-<h3> Fluxos alternativos:  <h3/>
-<h3>  Fluxo Alternativo – Passo 6 – Transferência não realizada <h3/>
+<h2> Fluxos Alternativos </h2>
+
+<h3> Fluxo Alternativo – Passo 5 – Transferência via boleto </h3>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do Ator | Ações do Sistema
 -- | --
-Voluntário não conclui a transferência. <br>Instituição financeira informa que não identificou transferência. | Sistema pergunta ao voluntário se ainda deseja realizar doação.
-Voluntário informa que deseja continuar | Sistema volta ao passo 2
+  | 5.Sistema armazena valor informado e registra instância da doação com status de “Não Finalizado”. <br>6. Sistema gera boleto com layout de sua entidade financeira com as informações do voluntário, ONG e valor informado. <br>7. Sistema abre boleto em nova guia do navegador, registra instância no sistema com status de “Não Finalizado”.
+8.Voluntário realiza pagamento do boleto dentro do prazo de 3 dias. <br>9. Entidade Financeira aprova transação. <br>10.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 9 do fluxo principal.
 
 <!--EndFragment-->
 </body>
 </html>
 
-<h3>Fluxo Alternativo – Passo 6 – Valor da doação incorreto <h3/>
+
+<h3> Fluxo Alternativo - Passo 5 - Transferência via cartão </h3>
+
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do Ator | Ações do Sistema
 -- | --
-Voluntário clica na opção voltar. | Sistema volta ao passo 2.
+  | 5.Sistema armazena valor informado e registra instância da doação com status de “Não Finalizado”.  <br>6.Sistema abre tela para inserir dados do cartão (Número do cartão, validade, código de segurança e nome do titular).
+7.Voluntário preenche informações do cartão. <br>8. Entidade Financeira aprova transação. <br>9.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 9 do fluxo principal.
 
 <!--EndFragment-->
 </body>
