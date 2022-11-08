@@ -30,7 +30,7 @@ Ponto de Extensão | Não há
 Ações do ator | Ações do sistema
 -- | --
 1 - ONG solicita abertura de campanha | 2 - Sistema processa dados da campanha   <br>2 - Sistema exibe voluntários compatíveis
-3 - ONG defini voluntários desejados | 4 - Sistema armazena relacionamento entre voluntário   e ONG   <br>5 - Sistema requisita revisão de informações
+3 - ONG defini voluntários desejados | 4 - Sistema armazena relacionamento entre voluntário e campanha   <br>5 - Sistema requisita revisão de informações
 6 - ONG confirma as informações | 7 - Sistema armazena informações da campanha  <br>8 - Sistema abre campanha <br>9 - Sistema notifica abertura da campanha para ONG   <br>10 - Sistema notifica existência da campanha à voluntários selecionados
 <!--EndFragment-->
 </body>
