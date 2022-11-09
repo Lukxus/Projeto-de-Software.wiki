@@ -3,8 +3,6 @@
 
 **TIA:**  32144547
 
-<img width="3075" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/88636387/193379538-01860e29-b380-4bc7-9cf1-c217cd28ef92.png">
-
 <h3> Caso de uso - Ajudar Financeiramente </h3>
 <html>
 <body>
