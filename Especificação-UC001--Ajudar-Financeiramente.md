@@ -35,8 +35,9 @@ Pontos de Extensão | Não há
 Ações do Ator | Ações do Sistema
 -- | --
 1.Voluntário seleciona opção de doar para a ONG. | 2.Sistema mostra tela perguntando qual será o método de transferência e valor a ser doado.
-<br>3.Voluntário informa método de transferência e valor da doação. | 4.Sistema lê informações da doação e continua com o método escolhido pelo voluntário. <br>5.Sistema puxa informações da ONG, envia código PIX ao doador e registra a instância de doação no sistema com status “Não Finalizado”.
-6.Voluntário faz leitura do código PIX e realiza a doação. <br>7.Entidade Financeira aprova transação. <br>8.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | 9.Sistema recebe notificação da entidade financeira e confere as informações do doador com as informações de afiliação. <br>10.Sistema reconhece doação, altera seu status para “Finalizado” e a registra em seu banco de dados com doador, montante e destinatário. <br>11. Sistema notifica voluntário que a doação foi recebida. <br>12. Sistema atualiza o valor arrecadado no site.
+<br>3.Voluntário informa método de transferência e valor da doação. | 4.Sistema lê informações da doação e continua com o método escolhido pelo voluntário. <br>5.Sistema puxa informações da ONG, passa dados para a instituição financeira e abre uma instância de doação no sistema com status “Não Finalizado”.
+6.Entidade Financeira emite transação PIX e envia código PIX para Rede + Social. | 7.Sistema recebe código PIX e mostra na tela do voluntário.
+8.Voluntário faz leitura do código PIX e realiza a doação. <br>9.Entidade Financeira aprova transação. <br>10.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | 11.Sistema recebe notificação da entidade financeira, altera status do pagamento para “Finalizado” e a registra em seu banco de dados com doador, montante e destinatário. <br>13. Sistema notifica voluntário que a doação foi recebida. <br>14. Sistema atualiza o valor arrecadado no site.
 
 <!--EndFragment-->
 </body>
@@ -52,7 +53,7 @@ Ações do Ator | Ações do Sistema
 Ações do Ator | Ações do Sistema
 -- | --
   | 5.Sistema armazena valor informado e registra instância da doação com status de “Não Finalizado”. <br>6. Sistema gera boleto com layout de sua entidade financeira com as informações do voluntário, ONG e valor informado. <br>7. Sistema abre boleto em nova guia do navegador, registra instância no sistema com status de “Não Finalizado”.
-8.Voluntário realiza pagamento do boleto dentro do prazo de 3 dias. <br>9. Entidade Financeira aprova transação. <br>10.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 9 do fluxo principal.
+8.Voluntário realiza pagamento do boleto dentro do prazo de 3 dias. <br>9. Entidade Financeira aprova transação. <br>10.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 11 do fluxo principal.
 
 <!--EndFragment-->
 </body>
@@ -68,7 +69,7 @@ Ações do Ator | Ações do Sistema
 Ações do Ator | Ações do Sistema
 -- | --
   | 5.Sistema armazena valor informado e registra instância da doação com status de “Não Finalizado”.  <br>6.Sistema abre tela para inserir dados do cartão (Número do cartão, validade, código de segurança e nome do titular).
-7.Voluntário preenche informações do cartão. <br>8. Entidade Financeira aprova transação. <br>9.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 9 do fluxo principal.
+7.Voluntário preenche informações do cartão. <br>8. Entidade Financeira aprova transação. <br>9.Entidade Financeira envia o comprovante da transação ao voluntário e notifica a ONG e a Rede + Social. | Sistema volta ao passo 11 do fluxo principal.
 
 <!--EndFragment-->
 </body>
