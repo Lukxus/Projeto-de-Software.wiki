@@ -10,8 +10,8 @@
 **3. Diagramas**
 * [Diagrama | Casos de uso](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Casos-de-uso)
 * [Diagrama | Diagrama de classes](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-classes)
-* [Diagrama | Diagrama de sequências UC001]()
-* [Diagrama | Diagrama de sequências UC002]()
+* [Diagrama | Diagrama de sequências UC001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC001)
+* [Diagrama | Diagrama de sequências UC002](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC002)
 * [Diagrama | Diagrama de sequências UC003](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC003)
 
 
