@@ -67,7 +67,7 @@ Ações do ator | Ações do sistema
 
 Ações do ator | Ações do sistema
 -- | --
-1 - ONG corrige as informações inseridas erroneamente | 2 - Sistema aceita a correção, e o caso de uso continua a partir do passo 7
+1 - ONG corrige as informações inseridas erroneamente | 2 - Sistema aceita a correção, e o caso de uso continua a partir do passo 6
 
 <!--EndFragment-->
 </body>
