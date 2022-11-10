@@ -4,7 +4,8 @@
 **TIA:** 32030411
 
 
-![image](https://user-images.githubusercontent.com/83554105/197400453-0287f001-6e05-45e1-8ec4-58514ec9fc00.png)
+<img width="2454" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/83554105/200983895-61a34b78-9efa-4b11-91be-ac3901b7b7dc.png">
+
 
 
 
