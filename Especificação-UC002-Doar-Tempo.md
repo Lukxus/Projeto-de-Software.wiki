@@ -51,7 +51,7 @@ Voluntário valida e-mail dentro de três horas. | Sistema salva os horários al
 
 Ações do ator | Ações do sistema
 -- | --
-. |  Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema informa que voluntario que ele não tem horário disponíveis condizentes com os horários da campanha. 
+. |  Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema informa que voluntario que ele não tem horário disponíveis condizentes com os horários da campanha. <br> Sistema cancela processo de doar tempo.
 
 </div></div></div><!--EndFragment-->
 </body>
@@ -64,7 +64,7 @@ Ações do ator | Ações do sistema
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntario não valida e-mail dentro de três horas |  Sistema cancela processo de associação
+Voluntario não valida e-mail dentro de três horas | Sistema cancela processo de doar tempo.
 
 </div></div></div><!--EndFragment-->
 </body>
