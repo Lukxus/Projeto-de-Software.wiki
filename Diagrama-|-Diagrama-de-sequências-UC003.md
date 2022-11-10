@@ -1,5 +1,5 @@
 ## Diagrama de sequências – Fluxo principal
-![Fluxo principal](https://user-images.githubusercontent.com/73042947/200978363-b5a656cf-93f1-4ece-924d-3e4ec45d83dd.png)
+![image](https://user-images.githubusercontent.com/73042947/200979570-ce6ad5a0-0404-4771-8065-8f623fe92b89.png)
 
 ## Diagrama de sequências – Fluxo de exceção – Passo 1 – ONG não preenche um campo obrigatório 
 ![Excessão - ONG não preenche um campo obrigatório ](https://user-images.githubusercontent.com/73042947/200978500-6edcb226-a17d-495c-8183-9a9cc8beb629.png)
