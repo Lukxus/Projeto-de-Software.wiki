@@ -1,2 +1,2 @@
+![image](https://user-images.githubusercontent.com/73042947/200977506-8036795c-451f-4bc0-a44e-2240757ffbc5.png)
 
-![Diagrama de classe UML2](https://user-images.githubusercontent.com/73042947/193380096-a5ba65ec-9708-49aa-9903-1351d8f9c3ee.png)
