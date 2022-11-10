@@ -7,14 +7,12 @@ Número | Regra de negócio
 RN1 | Transferência deve ser realizada dentro do prazo limite do método de pagamento escolhido.
 RN2 | Verificar e-mails de confirmação em até 3 horas
 RN3 | ONG não pode se desfiliar tendo uma campanha em andamento.
-RN4 | Transferências só podem ser feitas por PIX ou boleto
+RN4 | Transferências só podem ser feitas por PIX, boleto e cartão.
 RN5 | Voluntários não podem doar seu tempo para duas campanhas durante os mesmo período.
-RN6 | Todos afiliados podem ajudar monetariamente em campanhas
-RN7 | Apenas afiliados selecionados pela ONG podem virar ajudantes de uma campanha
-RN8 | ONG deve possuir acordo com bandeiras de cartões para ter a opção de pagamento por cartão habilitada.
-RN9 | Rede + Social precisa ter acordo com uma entidade financeira para a emissão de boletos.
-RN10 | Doações via boleto terão um prazo de até 3 dias para serem concluídas pelo sistema.
-RN11 | ONG precisa permitir à Rede + Social de receber detalhes sobre pagamentos efetuados via PIX de sua entidade financeira.
+RN6 | Todos afiliados podem ajudar monetariamente em campanhas.
+RN7 | ONG precisa permitir à Rede + Social de receber detalhes sobre pagamentos recebidos via PIX de sua entidade financeira.
+RN8 | Uma ONG que não abre uma campanha durante um período de 3 meses tem sua conta inativada.
+RN9 | Um voluntário que não participa de nenhuma campanha durante um período de 3 meses tem sua conta inativada.
 
 </div></div></div><!--EndFragment-->
 </body>
