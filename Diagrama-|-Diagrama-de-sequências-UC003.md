@@ -1,5 +1,6 @@
 <h2>Diagrama de sequências – Fluxo principal</h2>
-![image](https://user-images.githubusercontent.com/73042947/200977772-93a2fd84-3366-43ad-9e91-f4e489fca099.png)
+![image](https://user-images.githubusercontent.com/73042947/200978087-e115632d-f2fa-44f9-8321-430aa55d9ab1.png)
+
 
 <h2>Diagrama de sequências – Fluxo principal</h2>
 ![image](https://user-images.githubusercontent.com/73042947/200977849-693d2fa6-b5e0-493a-bfda-ad7bf3beda4b.png)
