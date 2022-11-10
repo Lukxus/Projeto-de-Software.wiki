@@ -1,2 +1,2 @@
 
-![Diagrama de caso de uso-1](https://user-images.githubusercontent.com/73042947/197914786-053eeab7-c06d-438e-8c31-7d6b4a6af1fd.png)
+![Diagrama de Casos de Uso](https://user-images.githubusercontent.com/88636387/200977419-3def72f7-11c6-445c-9167-b59435160a3b.png)
