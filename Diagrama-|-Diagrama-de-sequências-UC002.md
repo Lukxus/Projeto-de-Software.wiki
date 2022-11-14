@@ -14,4 +14,5 @@ Diagrama de Sequência alternativo: Sistema não tem horários disponíveis de t
 
 
 Diagrama de Sequência alternativo: Voluntário não valida e-mail dentro de 3 horas
-![Alternativo 2](https://user-images.githubusercontent.com/83554105/200980372-ac40c99c-80c6-441b-80b3-b60577a48c12.png)
+![ahhhh](https://user-images.githubusercontent.com/83554105/201558386-aaaeb87f-ae46-4f90-bbbb-dd12588bfdd3.png)
+
