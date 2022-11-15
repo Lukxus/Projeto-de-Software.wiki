@@ -34,7 +34,7 @@ Ações do ator | Ações do sistema
 -- | --
 Voluntário busca por campanhas. | Sistema busca por Campanhas abertas correspondentes a pesquisa. <br> Sistema mostra campanhas com horários correspondentes aos horários disponíveis do voluntario.
 Voluntário seleciona participar de determinada campanha. | Sistema mostra página da campanha.
-Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha. <br> Sistema mostra tela com horários disponíveis para trabalho.
+Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha e do voluntário. <br> Sistema mostra tela com horários disponíveis para trabalho.
 Voluntario seleciona horário de trabalho disponível.  | Sistema Processa formulário. <br> Sistema Envia e-mail de confirmacão para o voluntário.
 Voluntário confirma e-mail dentro de 3 horas | Sistema reserva horário nos horários disponíveis da campanha <br> Sistema atualiza horários disponíveis da campanha. <br> Sistema atualiza horário disponíveis do voluntário. <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
 
