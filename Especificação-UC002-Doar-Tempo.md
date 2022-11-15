@@ -32,9 +32,11 @@ Ponto de Extensão | Não há
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema abre formulário.
-Voluntario seleciona horário de trabalho disponível.  | Sistema Processa formulário <br>  Sistema envia e-mail para o voluntario confirmando a inscrição como ajudante na campanha.
-Voluntário valida e-mail dentro de três horas. | Sistema salva os horários alocados do Voluntario e da Campanha.  <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
+Voluntário busca por campanhas. | Sistema busca por Campanhas abertas correspondentes a pesquisa. <br> Sistema mostra campanhas com horários. correspondentes aos horários disponíveis do voluntario.
+Voluntário seleciona participar de determinada campanha. | Sistema mostra página da campanha.
+Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema mostra tela com horários disponíveis para trabalho.
+Voluntario seleciona horário de trabalho disponível.  | Sistema Processa formulário. <br> Sistema Envia e-mail de confirmacão para o voluntário.
+Voluntário confirma e-mail dentro de 3 horas | Sistema reserva horário nos horários disponíveis da campanha <br> Sistema atualiza horários disponíveis da campanha. <br> Sistema atualiza horário disponíveis do voluntário. <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
 
 
 
