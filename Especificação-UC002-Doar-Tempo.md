@@ -4,10 +4,6 @@
 **TIA:** 32030411
 
 
-<img width="2454" alt="Caso de Uso - Rede + Social" src="https://user-images.githubusercontent.com/83554105/200983895-61a34b78-9efa-4b11-91be-ac3901b7b7dc.png">
-
-
-
 
 
 <br><h2>Caso de Doar Tempo – Visão do Voluntário</h2>
