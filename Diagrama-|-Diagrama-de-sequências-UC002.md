@@ -2,7 +2,8 @@ Luiz Octavio Tassinari Saraiva - 32030411
 
 
 Diagrama de Sequência principal:
-![Principal](https://user-images.githubusercontent.com/83554105/200979972-1f43c5ff-fcc7-42ce-8e07-22a40e68d5ba.png)
+
+![arrumadoprinc](https://user-images.githubusercontent.com/83554105/201983276-0e3283a2-2d80-4a47-a787-d11966b4a2a6.png)
 
 
 
