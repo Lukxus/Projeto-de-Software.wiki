@@ -32,7 +32,7 @@ Ponto de Extensão | Não há
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntário busca por campanhas. | Sistema busca por Campanhas abertas correspondentes a pesquisa. <br> Sistema mostra campanhas com horários. correspondentes aos horários disponíveis do voluntario.
+Voluntário busca por campanhas. | Sistema busca por Campanhas abertas correspondentes a pesquisa. <br> Sistema mostra campanhas com horários correspondentes aos horários disponíveis do voluntario.
 Voluntário seleciona participar de determinada campanha. | Sistema mostra página da campanha.
 Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema mostra tela com horários disponíveis para trabalho.
 Voluntario seleciona horário de trabalho disponível.  | Sistema Processa formulário. <br> Sistema Envia e-mail de confirmacão para o voluntário.
