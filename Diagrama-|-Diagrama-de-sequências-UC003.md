@@ -1,2 +1,3 @@
 ## Diagrama de sequências – Fluxo principal
-![image](https://user-images.githubusercontent.com/73042947/200979570-ce6ad5a0-0404-4771-8065-8f623fe92b89.png)
+
+![Sequence Diagram - Criar Campanha](https://user-images.githubusercontent.com/73042947/202030703-f88479f3-3d71-403b-b339-8344a7a581f5.png)
