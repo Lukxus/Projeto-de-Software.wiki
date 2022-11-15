@@ -3,9 +3,8 @@ Luiz Octavio Tassinari Saraiva - 32030411
 
 Diagrama de Sequência principal:
 
-![arrumadoprinc](https://user-images.githubusercontent.com/83554105/201983276-0e3283a2-2d80-4a47-a787-d11966b4a2a6.png)
 
-
+![Principal](https://user-images.githubusercontent.com/83554105/201991411-bb8c2268-5367-44f7-92a0-a623fa2119f4.png)
 
 
 Diagrama de Sequência alternativo: Sistema não tem horários disponíveis de trabalho na Campanha e do Voluntario
