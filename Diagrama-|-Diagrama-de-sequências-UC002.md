@@ -4,6 +4,6 @@ Luiz Octavio Tassinari Saraiva - 32030411
 Diagrama de Sequência principal:
 
 
-![Principal](https://user-images.githubusercontent.com/83554105/201991411-bb8c2268-5367-44f7-92a0-a623fa2119f4.png)
 
 
+![aloooooo](https://user-images.githubusercontent.com/83554105/202028470-38a0d6fc-5a75-47fb-9716-26f63f787480.png)
