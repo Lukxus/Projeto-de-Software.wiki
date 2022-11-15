@@ -2,4 +2,4 @@
 
 ## Fluxo Principal - Pagamento por PIX
 
-![Fluxo Principal - Ajudar Financeiramente - PIX](https://user-images.githubusercontent.com/88636387/202006658-f22eecf0-a6b8-4619-938b-a452bcd3c264.png)
+![Fluxo Principal - Ajudar Financeiramente - PIX](https://user-images.githubusercontent.com/88636387/202033200-47335bd9-50e3-4ea4-b84d-00af422b34fa.png)
