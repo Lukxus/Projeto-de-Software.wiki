@@ -13,7 +13,7 @@
 * [Diagrama de sequências - UC001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC001)
 * [Diagrama de Classes de Projeto - UC001](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-de-Classes-de-Projeto---Ajudar-Financeiramente)
 * [Diagrama de sequências - UC002](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC002)
-* [Diagrama de Classes de Projeto - UC002]()
+* [Diagrama de Classes de Projeto - UC002](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-de-Classes-de-Projeto-UC002)
 * [Diagrama de sequências - UC003](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC003)
 * [Diagrama de Classes de Projeto - UC003](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-de-Classes-de-Projeto-UC003)
 
