@@ -11,12 +11,12 @@
 Identificador | UC001
 -- | --
 Nome | Ajudar Financeiramente
-Atores | Voluntário, Entidade Financeira
+Atores | Voluntário, Instituição Financeira
 Sumário | Voluntário realiza uma doação para uma ONG.
 Complexidade | Alta.
 Regras de Negócio | RN1,RN4,RN6,RN7
 Pré-condições | Campanha aberta e voluntário estar logado na plataforma.
-Pós-condição | Doação finalizada e registrada no sistema e valor arrecadado da campanha alterado.
+Pós-condição | Doação finalizada e registrada na campanha e valor arrecadado da campanha alterado.
 Pontos de Inclusão | Não há
 Pontos de Extensão | Não há
 
@@ -32,33 +32,35 @@ Pontos de Extensão | Não há
 
 Ações do Ator | Ações do Sistema
 -- | --
-1.Voluntário seleciona opção de doar dinheiro para uma ONG. | 2.Sistema mostra tela perguntando qual será o método de transferência e valor a ser doado.
-<br>3.Voluntário informa método de transferência e valor da doação. | 4.Sistema lê e valida informações e puxa informações da ONG. <br>5.Sistema prossegue com método escolhido e requisita geração de código PIX à instituição financeira.
-6.Entidade Financeira emite transação PIX e envia código PIX para Rede + Social. | 7.Sistema recebe código PIX e mostra na tela do voluntário.
-8.Voluntário faz leitura do código PIX e realiza a doação. <br>9.Entidade Financeira aprova transação. <br>10.Entidade Financeira notifica Rede + Social. | 11.Sistema recebe notificação da entidade financeira e a registra em seu banco de dados a doação e pagamento. <br>13. Sistema atualiza o valor arrecadado no site. <br>14.Sistema notifica voluntário que a doação foi recebida. 
+1.Voluntário busca campanhas ativas. | 2.Sistema busca e exibe campanhas ativas.
+3.Voluntário seleciona campanha | 4.Sistema exibe informações da campanha.
+5.Voluntário seleciona opção de doar dinheiro para uma ONG. <br>6.Voluntário confirma opção. | 7.Sistema cria doação e vincula doador e ONG. <br>8.Sistema exibe tela com método de pagamento e valor da doação.
+8.Voluntário informa método de pagamento e valor da doação.<br>9.Voluntário confirma informações da doação. | 10.Sistema processa informações e vincula método à doação. <br>11.Sistema requisita código PIX à instituição financeira.
+12.Entidade Financeira emite transação PIX e envia código PIX para Rede + Social. | 13.Sistema recebe código PIX e mostra na tela do voluntário.
+14.Voluntário faz leitura do código PIX e realiza a doação. <br>15.Entidade Financeira aprova transação. <br>16.Entidade Financeira notifica Rede + Social. | 17.Sistema recebe notificação da entidade financeira e a registra a doação na campanha e a data e valor do pagamento. <br>18.Sistema exibe tela de doação concluída. <br>19.Sistema atualiza o valor arrecadado no site. 
 <!--EndFragment-->
 </body>
 </html>
 
 <h2> Fluxos Alternativos </h2>
 
-<h3> Fluxo Alternativo – Passo 5 – Transferência via boleto </h3>
+<h3> Fluxo Alternativo – Passo 11 – Transferência via boleto </h3>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do Ator | Ações do Sistema
 -- | --
-  | 5.Sistema prossegue com método informado e puxa dados do voluntário e da ONG. <br>6. Sistema pede geração de boleto à entidade financeira. <br>7. Sistema abre boleto em nova guia do navegador, registra instância no sistema com status de “Não Finalizado”.
-8.Entidade Financeira emite boleto e envia a Rede + Social | 9.Sistema abre boleto em nova guia.
-10.Voluntário realiza pagamento do boleto. | Sistema volta ao passo 9 do fluxo principal.
+  | 11.Sistema pede geração de boleto à instituição financeira.
+12.Entidade Financeira emite boleto e envia a Rede + Social | 13.Sistema abre boleto em nova guia.
+14.Voluntário realiza pagamento do boleto. | Sistema volta ao passo 15 do fluxo principal.
 
 <!--EndFragment-->
 </body>
 </html>
 
 
-<h3> Fluxo Alternativo - Passo 5 - Transferência via cartão </h3>
+<h3> Fluxo Alternativo - Passo 11 - Transferência via cartão </h3>
 
 <html>
 <body>
@@ -66,9 +68,8 @@ Ações do Ator | Ações do Sistema
 
 Ações do Ator | Ações do Sistema
 -- | --
-  | 5.Sistema busca dados da ONG e prossegue com o método escolhido.  
-6.Entidade financeira envia página de pagamento| 7.Sistema armazena e abre página em nova guia para inserir dados do cartão (Número do cartão, validade, código de segurança e nome do titular).
-8.Voluntário preenche informações do cartão.  | Sistema volta ao passo 9 do fluxo principal.
+  | 11.Sistema direciona voluntário para a página de pagamento.  
+12.Voluntário preenche informações do cartão. <br>13.Voluntário realiza pagamento.  | Sistema volta ao passo 15 do fluxo principal.
 
 <!--EndFragment-->
 </body>
