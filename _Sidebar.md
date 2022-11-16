@@ -15,7 +15,7 @@
 * [Diagrama | De sequências UC003](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-%7C-Diagrama-de-sequ%C3%AAncias-UC003)
 * [Diagrama | De Classes de Projeto UC001]()
 * [Diagrama | De Classes de Projeto UC002]()
-* [Diagrama | De Classes de Projeto UC003]()
+* [Diagrama | De Classes de Projeto UC003](https://github.com/Lukxus/Projeto-de-Software/wiki/Diagrama-de-Classes-de-Projeto-UC003)
 
 **4. Especificações**
 * [Regras de negócio](https://github.com/Lukxus/Projeto-de-Software/wiki/Regras-de-neg%C3%B3cio)
