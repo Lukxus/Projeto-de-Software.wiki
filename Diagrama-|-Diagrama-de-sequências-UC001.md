@@ -2,5 +2,4 @@
 
 ## Fluxo Principal - Pagamento por PIX
 
-
-![Fluxo Principal - Ajudar Financeiramente - PIX](https://user-images.githubusercontent.com/88636387/202053311-13cb9d45-c91e-4ec0-b086-e5ea78933d8a.png)
+![Diagrama de Sequencia - Thiago](https://user-images.githubusercontent.com/88636387/203664767-fa7a0ec6-381a-43a2-892b-e729a0db3fa1.png)
