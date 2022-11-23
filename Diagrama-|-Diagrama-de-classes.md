@@ -1,4 +1,5 @@
 
 
 
-![Diagrama de Classes R+S](https://user-images.githubusercontent.com/88636387/203446841-c4760c2f-83f7-4635-af1e-f218f27b4bce.png)
+![Diagrama de Classes Final](https://user-images.githubusercontent.com/88636387/203664618-aee19fb3-f22c-4a0f-a4ce-0de4f21b92de.png)
+
