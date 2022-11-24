@@ -32,11 +32,11 @@ Ponto de Extensão | Não há
 
 Ações do ator | Ações do sistema
 -- | --
-Voluntário busca por campanhas. | Sistema busca por Campanhas abertas correspondentes a pesquisa. <br> Sistema mostra campanhas com horários correspondentes aos horários disponíveis do voluntario.
-Voluntário seleciona participar de determinada campanha. | Sistema mostra página da campanha.
-Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho na Campanha e do voluntário. <br> Sistema mostra tela com horários disponíveis para trabalho.
-Voluntario seleciona horário de trabalho disponível.  | Sistema Processa formulário. <br> Sistema Envia e-mail de confirmacão para o voluntário.
-Voluntário confirma e-mail dentro de 3 horas | Sistema reserva horário nos horários disponíveis da campanha <br> Sistema atualiza horários disponíveis da campanha. <br> Sistema atualiza horário disponíveis do voluntário. <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
+Voluntário busca por Ongs. | Sistema busca por Ongs . <br> Sistema mostra Ongs.
+Voluntário abre perfil de Ong. | Sistema mostra perfil da Ong.
+Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho da Ong e do voluntário. <br> Sistema mostra tela com horários disponíveis para trabalho.
+Voluntario seleciona horário de trabalho disponível e atividade.  | Sistema Envia e-mail de confirmacão para o voluntário.
+Voluntário confirma e-mail dentro de 3 horas | Sistema atualiza horários da Ong <br> Sistema atualiza atividades da Ong <br> Sistema atualiza horário do voluntário. <br> Sistema atualiza histórico do Voluntário <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
 
 
 
@@ -44,13 +44,13 @@ Voluntário confirma e-mail dentro de 3 horas | Sistema reserva horário nos hor
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo – Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario</h2>
+<br><h2>Fluxo alternativo – Passo – Sistema consulta horários disponíveis de trabalho da Onge do Voluntario</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW226017528 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW226017528 BCX2" style="display: flex; justify-content: flex-start;"><div id="{185dda94-55a4-443b-a9b7-e935b8703381}{143}" class="WACAltTextDescribedBy SCXW226017528 BCX2" aria-hidden="true"></div>
 
 Ações do ator | Ações do sistema
 -- | --
-. |  Sistema consulta horários disponíveis de trabalho na Campanha e do Voluntario. <br> Sistema informa que voluntario que ele não tem horário disponíveis condizentes com os horários da campanha. <br> Sistema cancela processo de doar tempo.
+. |  Sistema consulta horários disponíveis de trabalho na Ong e do Voluntario. <br> Sistema informa que voluntario que ele não tem horário disponíveis condizentes com os horários da Ong. <br> Sistema cancela processo de doar tempo.
 
 </div></div></div><!--EndFragment-->
 </body>
