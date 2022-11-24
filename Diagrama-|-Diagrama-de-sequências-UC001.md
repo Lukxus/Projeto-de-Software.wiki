@@ -2,5 +2,4 @@
 
 ## Fluxo Principal - Pagamento por PIX
 
-
-![Diagrama de Sequencia - Thiago](https://user-images.githubusercontent.com/88636387/203665065-0b733b40-cc05-48d0-8c5e-978623f41083.png)
+![Diagrama de Sequencia - Thiago](https://user-images.githubusercontent.com/88636387/203668044-cadb504f-1423-4517-9323-456393f34dcd.png)
