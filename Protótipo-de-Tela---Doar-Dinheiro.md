@@ -1,5 +1,4 @@
 
-![iPhone 13 Pro Max - 4](https://user-images.githubusercontent.com/88636387/203669241-988b7258-3e74-46ea-bd3b-b22fcff4cb99.png)
 ![iPhone 13 Pro Max - 7](https://user-images.githubusercontent.com/88636387/203669254-d266215a-c40c-4cd7-9f06-6c0bbfd47131.png)
 ![iPhone 13 Pro Max - 8](https://user-images.githubusercontent.com/88636387/203669262-8274337a-a4a1-4932-ad69-2d56cc109be3.png)
 ![iPhone 13 Pro Max - 18](https://user-images.githubusercontent.com/88636387/203669282-19ab4268-47a7-4fb4-8b5c-c452975684d5.png)
