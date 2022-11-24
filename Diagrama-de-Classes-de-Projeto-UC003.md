@@ -2,4 +2,5 @@
 **Nome:** Lucas Paulo da Rocha
 <br>**TIA:** 32196628<br>
 
-![class diagram - RS](https://user-images.githubusercontent.com/73042947/202053300-4d7fa94d-6a81-4324-b708-a3ec18996548.png)
+
+![classesprojeto](https://user-images.githubusercontent.com/73042947/203676737-3044b463-8747-4670-a8af-34610856c8bb.png)
