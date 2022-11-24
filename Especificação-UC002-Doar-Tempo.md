@@ -44,7 +44,7 @@ Voluntário confirma e-mail dentro de 3 horas | Sistema atualiza horários da On
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo – Sistema consulta horários disponíveis de trabalho da Onge do Voluntario</h2>
+<br><h2>Fluxo alternativo – Passo – Sistema consulta horários disponíveis de trabalho da Ong e do Voluntario</h2>
 <html><body>
 <!--StartFragment--><div id="WACViewPanel_ClipboardElement" class="WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover" spellcheck="false" style="overflow: hidden; visibility: visible; direction: ltr;" tabindex="0" contenteditable="false"><div class="OutlineElement Ltr SCXW226017528 BCX2" style="direction: ltr;"><div class="TableContainer Ltr SCXW226017528 BCX2" style="display: flex; justify-content: flex-start;"><div id="{185dda94-55a4-443b-a9b7-e935b8703381}{143}" class="WACAltTextDescribedBy SCXW226017528 BCX2" aria-hidden="true"></div>
 
