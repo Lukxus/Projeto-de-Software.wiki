@@ -12,9 +12,9 @@ Identificador | UC003
 -- | --
 Nome | Abrir campanha
 Atores | ONG
-Sumário | Juntar Voluntários e ONGs com perfis semelhantes para uma ação
+Sumário | Juntar Voluntários e ONGs com perfis semelhantes para uma campanha
 Complexidade | Baixa
-Regras de negócio | RN5
+Regras de negócio | RN3, RN5, RN8 e RN9
 Pré-Condições | ONG deve ter conta ativa
 Pós-Condições | Informações de datas, local, voluntários, nome e tipo da campanha são armazenadas<br>Campanha é criada
 Ponto de Inclusão | Não há
@@ -675,11 +675,16 @@ href="file:///C:/Users/Rocha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 
 Ações do ator | Ações do sistema
 -- | --
-1.         ONG solicita abertura de campanha | 2.         Sistema processa formulário de informações   campanha
-3.         ONG Preenche informações da campanha | 4.         Sistema processa informações da campanha<br>   5.         Sistema armazena informações da campanha<br>   6.         Sistema exibe formulário de dados da campanha
-7.         ONG Preenche dados da campanha | 8.         Sistema processa dados da campanha<br>   9.         Sistema armazena dados da campanha<br>   10.     Sistema busca possíveis voluntários para   campanha<br>   11.     Sistema exibe possíveis voluntários
-12.     ONG seleciona voluntários desejados | 13.     Sistema armazena relacionamento entre   voluntário e ONG<br>   14.     Sistema requisita revisão de informações
-15.     ONG confirma as informações | 16.     Sistema armazena informações da campanha<br>   17.     Sistema abre campanha<br>   18.     Sistema notifica abertura da campanha para ONG<br>   19.     Sistema notifica existência da campanha à voluntários   selecionados
+1 - Representante da ONG solicita criação de campanha | 2 - Sistema processa solicitação e abre uma nova campanha <br>3 - Sistema vincula ONG com a campanha e exibe formulário de informações sobre a campanha
+4 - Representante da ONG Preenche título da campanha | 5 - Sistema valida título
+6 - Representante da ONG Preenche descrição da campanha | 7 - Sistema valida descrição
+8 - Representante da ONG Preenche data de início da campanha | 9 - Sistema valida data de início
+10 - Representante da ONG Preenche data de término da campanha | 11 - Sistema valida data de término
+12 - Representante da ONG Preenche meta de arrecadação da campanha | 13 - Sistema valida meta de arrecadação
+14 - Representante da ONG Preenche horários da campanha | 15 - Sistema valida horários
+16 - Representante da ONG confirma informações da campanha | 17 - Sistema processa informações e as armazena na campanha<br>   18 - Sistema busca possíveis voluntários para campanha<br>   19 - Sistema exibe possíveis voluntários
+20 - Representante da ONG seleciona voluntários desejados | 21 - Sistema valida voluntários selecionados
+22 - ONG confirma voluntários selecionados | 23 - Sistema armazena potênciais voluntários<br>   24 - Sistema notifica ONG da abertura da campanha<br>   25 - Sistema notifica abertura da campanha para voluntário<br>   26 - Sistema exibe tela de confirmação da criação da campanha ao representante da ONG
 
 
 
@@ -689,7 +694,7 @@ Ações do ator | Ações do sistema
 </html>
 
 
-<br><h2>Fluxo de exceção – Passo 3 – ONG não preenche um campo obrigatório </h2>
+<br><h2>Fluxo de exceção – Passos 4, 6, 8, 10, 12, 14, 20 – ONG não preenche um campo obrigatório </h2>
 <html>
 <body>
 <!--StartFragment-->
@@ -697,13 +702,13 @@ Ações do ator | Ações do sistema
 Ações do ator | Ações do sistema
 -- | --
  . | 1 - Sistema reporta o fato e requisita uma nova resposta
-2 - ONG corrige os dados informados e o caso de uso prossegue a partir do passo 3 | .
+2 - ONG corrige os dados informados e o caso de uso prossegue a partir do passo seguinte do fluxo principal | .
 
 <!--EndFragment-->
 </body>
 </html>
 
-<br><h2>Fluxo alternativo – Passo 12 – Perfil de voluntário definido pela ONG não é compatível com nenhum voluntário ativo</h2>
+<br><h2>Fluxo alternativo – Passo 18 – Perfil de voluntário definido pela ONG não é compatível com nenhum voluntário ativo</h2>
 <html>
 <body>
 <!--StartFragment-->
@@ -711,16 +716,16 @@ Ações do ator | Ações do sistema
 Ações do ator | Ações do sistema
 -- | --
 . | 1 - Sistema reporta fato, exibe novos voluntários e requisita uma nova resposta
-2 - ONG seleciona voluntários desejados e o caso de uso prossegue a partir do passo 4 | .
+2 - ONG seleciona voluntários desejados e o caso de uso prossegue a partir do passo 21 | .
 
-<br><h2>Fluxo alternativo – Passo 14 – ONG detecta erro nas informações</h2>
+<br><h2>Fluxo alternativo – Passo 16 – Representante da ONG detecta erro nas informações</h2>
 <html>
 <body>
 <!--StartFragment-->
 
 Ações do ator | Ações do sistema
 -- | --
-1 - ONG corrige as informações inseridas erroneamente | 2 - Sistema aceita a correção, e o caso de uso continua a partir do passo 6
+1 - Representante da ONG corrige as informações inseridas erroneamente | 2 - Sistema aceita a correção, e o caso de uso continua a partir do passo 16
 
 <!--EndFragment-->
 </body>
