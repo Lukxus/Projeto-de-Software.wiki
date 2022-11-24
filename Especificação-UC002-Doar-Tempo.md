@@ -35,7 +35,7 @@ Ações do ator | Ações do sistema
 Voluntário abre tela de Ongs. | Sistema busca por Ongs . <br> Sistema mostra Ongs.
 Voluntário abre perfil de Ong. | Sistema mostra perfil da Ong.
 Voluntário seleciona opção de doar tempo | Sistema consulta horários disponíveis de trabalho da Ong e do voluntário. <br> Sistema mostra tela com horários disponíveis para trabalho.
-Voluntario seleciona horário de trabalho disponível e atividade.  | Sistema Envia e-mail de confirmacão para o voluntário.
+Voluntario seleciona horário de trabalho disponível e atividade.  | Sistema notifica envio de email <br> Sistema Envia e-mail de confirmacão para o voluntário.
 Voluntário confirma e-mail dentro de 3 horas | Sistema atualiza horários da Ong <br> Sistema atualiza atividades da Ong <br> Sistema atualiza horário do voluntário. <br> Sistema atualiza histórico do Voluntário <br> Sistema envia e-mail avisando a ONG sobre o voluntário.
 
 
