@@ -4,5 +4,4 @@ Luiz Octavio Tassinari Saraiva - 32030411
 Diagrama de Sequência principal:
 
 
-
-![atualizado1111](https://user-images.githubusercontent.com/83554105/202056158-a538c3a1-8150-4d75-af94-e6b585acf411.png)
+![Fluxo Principal - Doar Tempo - final](https://user-images.githubusercontent.com/83554105/203669017-883cef26-3abf-4623-a759-fe33a45721c6.png)
